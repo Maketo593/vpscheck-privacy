@@ -1,6 +1,7 @@
 ---
 title: Politique de confidentialité — VPS Check
 lang: fr
+permalink: /politique-de-confidentialite/
 ---
 
 # Politique de confidentialité — VPS Check

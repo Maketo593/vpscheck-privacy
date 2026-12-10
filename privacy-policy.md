@@ -1,6 +1,7 @@
 ---
 title: Privacy Policy — VPS Check
 lang: en
+permalink: /privacy-policy/
 ---
 
 # Privacy Policy — VPS Check

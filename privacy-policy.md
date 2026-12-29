@@ -6,7 +6,7 @@ permalink: /privacy-policy/
 
 # Privacy Policy — VPS Check
 
-Last updated: December 10, 2026
+Last updated: December 29, 2026
 
 VPS Check is an independent, **unofficial** Android app that tracks OVHcloud VPS availability. It is not affiliated
 with, endorsed or sponsored by OVHcloud.
@@ -47,8 +47,12 @@ Android 13+ asks for permission to show notifications; it is used only for alert
 We do not sell or share data, show ads, build profiles, or collect location, contacts or advertising IDs.
 
 ## Retention and deletion
-Nothing is kept server-side. To remove everything: turn alerts off (unsubscribes), then uninstall the app or clear
-its data in Android settings.
+Nothing is kept on our server. To remove the data on your phone: turn alerts off (unsubscribes), then uninstall the
+app or clear its data in Android settings.
+
+This does not erase the installation identifier that Google (Firebase) assigned if you turned alerts on. It contains
+neither your name nor your e-mail address. Google keeps and deletes it according to its own rules (see its privacy
+policy, linked above).
 
 ## Your rights
 Since we hold no personal data about you, there is nothing to access or erase on our side. For questions, or to

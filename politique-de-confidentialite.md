@@ -6,7 +6,7 @@ permalink: /politique-de-confidentialite/
 
 # Politique de confidentialité — VPS Check
 
-Dernière mise à jour : 10 décembre 2026
+Dernière mise à jour : 29 décembre 2026
 
 VPS Check est une application Android indépendante, **non officielle**, qui suit la disponibilité des VPS
 d'OVHcloud. Elle n'est ni affiliée à OVHcloud, ni approuvée ou sponsorisée par cette société.
@@ -49,8 +49,12 @@ Nous ne vendons ni ne partageons de données, n'affichons pas de publicité, ne 
 ni localisation, ni contacts, ni identifiant publicitaire.
 
 ## Conservation et suppression
-Rien n'est conservé côté serveur. Pour tout supprimer : coupez les alertes (désabonnement), puis désinstallez
-l'application ou effacez ses données dans les réglages Android.
+Rien n'est conservé sur notre serveur. Pour supprimer les données du téléphone : coupez les alertes
+(désabonnement), puis désinstallez l'application ou effacez ses données dans les réglages Android.
+
+Cela n'efface pas l'identifiant d'installation que Google (Firebase) a attribué si vous avez activé les alertes.
+Il ne contient ni votre nom ni votre adresse e-mail. Il est conservé et supprimé par Google selon ses
+règles (voir sa politique de confidentialité, liée plus haut).
 
 ## Vos droits
 Comme nous ne détenons aucune donnée personnelle vous concernant, il n'y a rien à consulter ou à effacer chez nous.

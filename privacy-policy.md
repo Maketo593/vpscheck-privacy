@@ -8,8 +8,8 @@ permalink: /privacy-policy/
 
 Last updated: December 29, 2026
 
-VPS Check is an independent, **unofficial** Android app that tracks OVHcloud VPS availability. It is not affiliated
-with, endorsed or sponsored by OVHcloud.
+VPS Check is an independent, **unofficial** Android app that tracks the availability of OVHcloud VPS and Hetzner Cloud
+servers. It is not affiliated with, endorsed or sponsored by either company.
 
 **Publisher**: Maketo593 — **Contact**: maketo593@gmail.com
 
@@ -28,11 +28,14 @@ uninstall the app.
 ### Network requests made by the app
 - **OVHcloud public API**: the app reads stock and the price catalogue (no authentication). As with any web request,
   OVHcloud sees your device's IP address. See OVHcloud's privacy policy.
+- **Firebase Realtime Database (Google)**: the app reads Hetzner stock and prices there, published by our server,
+  even if you do not turn alerts on. It sends nothing about you; as with any web request, Google sees your device's
+  IP address. Hetzner receives no request from your phone.
 - **Firebase Cloud Messaging (Google)**: used to receive alerts (see below).
 
 ### Restock alerts
 When you turn alerts on, the app subscribes to a **Firebase Cloud Messaging topic** shared by all users. A server we
-run checks stock about every 2 minutes and publishes changes to that topic, **without knowing who receives them**.
+run checks stock every 1 to 2 minutes and publishes changes to that topic, **without knowing who receives them**.
 - The **server stores no device identifier, token or user IP address**, and does not know your filters: they are
   applied on your phone.
 - To deliver messages, Google (Firebase Cloud Messaging and Firebase Installations) assigns the app an installation
